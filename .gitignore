@@ -1,0 +1,22 @@
+## .NET build output
+bin/
+obj/
+
+## Visual Studio
+*.user
+*.suo
+.vs/
+
+## Secrets & local config — KHÔNG commit
+appsettings.Local.json
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json
+
+## Logs
+*.log
+
+## OS
+.DS_Store
+Thumbs.db
+wwwroot/uploads/
